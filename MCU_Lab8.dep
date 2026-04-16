@@ -1,0 +1,14 @@
+Dependencies for Project 'MCU', Target 'Lab8': (DO NOT MODIFY !)
+F (.\startup.s)(0x6747378C)(--cpu Cortex-M4 --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Luminary--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\MCU_main.c)(0x675B2BAA)(-c --cpu Cortex-M4 -D__EVAL -g -O0 --apcs=interwork --split_sections --signed_chars -I.. -I..\..\..-I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Luminary-Drvmdk -DPART_LM4F120H5QR-o .\mcu_main.o --omf_browse .\mcu_main.crf --depend .\mcu_main.d)
+I (tm4c123gh6pm.h)(0x51D3F222)
+I (DC_Motor.h)(0x67474270)
+I (Servo_Motor.h)(0x6746BF7C)
+I (Sonic_Sensor.h)(0x674EA836)
+F (.\DC_Motor_main.c)(0x675B2D25)(-c --cpu Cortex-M4 -D__EVAL -g -O0 --apcs=interwork --split_sections --signed_chars -I.. -I..\..\..-I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Luminary-Drvmdk -DPART_LM4F120H5QR-o .\dc_motor_main.o --omf_browse .\dc_motor_main.crf --depend .\dc_motor_main.d)
+I (tm4c123gh6pm.h)(0x51D3F222)
+F (.\Servo Motor_main.c)(0x675B0C21)(-c --cpu Cortex-M4 -D__EVAL -g -O0 --apcs=interwork --split_sections --signed_chars -I.. -I..\..\..-I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Luminary-Drvmdk -DPART_LM4F120H5QR-o ".\servo motor_main.o" --omf_browse ".\servo motor_main.crf" --depend ".\servo motor_main.d")
+I (tm4c123gh6pm.h)(0x51D3F222)
+F (.\Sonic Sensor_main.c)(0x675AB24A)(-c --cpu Cortex-M4 -D__EVAL -g -O0 --apcs=interwork --split_sections --signed_chars -I.. -I..\..\..-I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Luminary-Drvmdk -DPART_LM4F120H5QR-o ".\sonic sensor_main.o" --omf_browse ".\sonic sensor_main.crf" --depend ".\sonic sensor_main.d")
+I (tm4c123gh6pm.h)(0x51D3F222)
+F (.\texas.o)(0x5698A0CE)()

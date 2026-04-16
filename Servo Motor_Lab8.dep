@@ -1,0 +1,5 @@
+Dependencies for Project 'Servo Motor', Target 'Lab8': (DO NOT MODIFY !)
+F (.\startup.s)(0x57012B08)(--cpu Cortex-M4 --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Luminary--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (Servo Motor_main.c)(0x67453E59)(-c --cpu Cortex-M4 -D__EVAL -g -O0 --apcs=interwork --split_sections --signed_chars -I.. -I..\..\..-I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Luminary-Drvmdk -DPART_LM4F120H5QR-o ".\servo motor_main.o" --omf_browse ".\servo motor_main.crf" --depend ".\servo motor_main.d")
+I (tm4c123gh6pm.h)(0x51D3F222)
+F (.\texas.o)(0x5698A0CE)()
